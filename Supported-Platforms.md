@@ -1,0 +1,15 @@
+|name|platform|
+|:----:|:----:|
+|qzone|QQ空间与朋友网|
+|qq|QQ好友|
+|douban|豆瓣|
+|sinaweibo|新浪微博|
+|renren|人人网|
+|wechat|微信|
+|kaixin|开心网|
+|pengyou|朋友网|
+|tieba|百度贴吧|
+|renminweibo|人民微博|
+|hexunweibo|和讯财经微博|
+|tianya|天涯网|
+|reddit|Reddit|
