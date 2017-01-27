@@ -43,8 +43,8 @@ All configurable params is listed below:
 |bookmark|boolean|if a bookmark entry is included|true/false|false|
 |more|boolean|if a "more" panel will be included|true/false|true|
 |renderText|boolean|if text will be shown|true/false|false|
-|platforms|Array|customized shown platforms|---|---|
-|extends|Array|customized platforms shown in the "more" panel|---|---|
+|platforms|Array|customized shown platforms|---|undefined|
+|extends|Array|customized platforms shown in the "more" panel|---|undefined|
 |stat|Object|if statistics port is enabled|---|undefined|
 
 #### Explanation
