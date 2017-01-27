@@ -5,7 +5,7 @@ So we include a "more" entry, which is a "..." icon by default. When the cursor 
 The param that controls the "more" feature is ```more```and```extended```，the latter one will only be used if the former one is set to true(by default it is true). An example is shown as follows:
 
 ```javascript
-$("#container6").hshare({
+$("#container").hshare({
     more: true,
     extended: [{
         name: "pengyou"
