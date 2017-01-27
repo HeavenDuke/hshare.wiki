@@ -59,6 +59,7 @@ For example, here is the configuration data for the Qzone platform that we speci
 ```
 
 defailed explanation is shown below:
+
 |name|type|meaning|
 |:--:|:--:|:--:|
 |name|String|the name of the platform|
@@ -85,6 +86,7 @@ But if you use the default template of our supported platforms, remember that th
 </a>
 ```
 Correspondingly, the following reserved param key will be used:
+
 |name|type|meaning|
 |:--:|:--:|:--:|
 |css|String|css class that the entry use(defined in **hshare.min.css**)|
