@@ -52,7 +52,7 @@ All configurable params is listed below:
 * **print**: this param specifies an entry. Clicking it will allow user to print current webpage.
 * **bookmark**: this param specifies an entry. Clicking it and an alert will be shown, telling user to use "Ctrl + D" to put the webpage into their browsers favorite list.' 
 * **more**: since we support 40 platforms, show all platforms in a single line is likely to mess up the whole page. So we include a "more" entry, which is a "..." icon by default. When the cursor hovers above the entry, a panel including all the rest supported platforms will show up.
-
+* **size**: To make sure that the text will be shown properly, if renderText is set to true, then no matter what value that size param carries, the rendered icon size will always be "small"
 #### More
 * Rules in specifying params is shown in [Rules](https://github.com/HeavenDuke/hshare/wiki/Rules)
 * Supported Platforms is shown in [Supported platforms](https://github.com/HeavenDuke/hshare/wiki/Supported-Platforms)
