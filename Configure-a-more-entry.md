@@ -1,4 +1,4 @@
-Since we support 40 platforms, show all platforms in a single line is likely to mess up the whole page. 
+Since we support 40 platforms, showing all platforms in a single line is likely to mess up the whole page. 
 
 So we include a "more" entry, which is a "..." icon by default. When the cursor hovers above the entry, a panel including all the rest supported platforms will show up.
 
