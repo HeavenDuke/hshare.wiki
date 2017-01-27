@@ -24,6 +24,7 @@ $("#container").hshare({
 hshare embeds the corresponding configuration for these platforms and will use them during rendering.
 
 **Remember: If you don't specify platforms(platforms param's value is undefined) then the following platform will be used by default,**
+
 |name|platform|
 |:--:|:--:|
 |qzone|QQ空间|
