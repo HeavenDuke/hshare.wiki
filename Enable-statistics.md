@@ -25,7 +25,7 @@ Response:
 }
 ```
 
-#### updateStat
+### updateStat
 **URL**: [customized]
 **Method**: POST
 **Request Type**: JSON
