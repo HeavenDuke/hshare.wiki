@@ -1,9 +1,4 @@
 ## Install
-**npm**
-```plain
-npm install --save hshare
-```
-
 **bower**
 ```plain
 bower install --save bower
