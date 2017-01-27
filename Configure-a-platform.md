@@ -75,7 +75,7 @@ in the above example, params consists of key-value pairs. In the HTML template, 
 </a>
 ```
 
-#### Notice1
+#### Notice 1
 All params can be overritten. If you specify a customized template, you can specify any params as you like.
 
 But if you use the default template of our supported platforms, remember that the default template is as followed:
@@ -98,7 +98,7 @@ Correspondingly, the following reserved param key will be used:
 |hint|String|tooltip that will be shown when the cursor hovers above the entry|
 |icon|String(url)|icon that the entry use|
 
-#### notice2
+#### Notice 2
 
 since the callback param is a function used as event handler, its format should be like:
 ```javascript
